@@ -872,7 +872,6 @@
 | AgentTune | [agent-tune-com](https://apis.io/providers/agent-tune-com/) | [agent-tune-com](https://github.com/api-evangelist/agent-tune-com) |
 | EDGE | [agent-z-app](https://apis.io/providers/agent-z-app/) | [agent-z-app](https://github.com/api-evangelist/agent-z-app) |
 | Agent4.io | [agent4-io](https://apis.io/providers/agent4-io/) | [agent4-io](https://github.com/api-evangelist/agent4-io) |
-| agent402.dev | [agent402-dev](https://apis.io/providers/agent402-dev/) | [agent402-dev](https://github.com/api-evangelist/agent402-dev) |
 | Agent402 Tools | [agent402-tools](https://apis.io/providers/agent402-tools/) | [agent402-tools](https://github.com/api-evangelist/agent402-tools) |
 | Agenta | [agenta](https://apis.io/providers/agenta/) | [agenta](https://github.com/api-evangelist/agenta) |
 | AgentAddress | [agentaddress-dev](https://apis.io/providers/agentaddress-dev/) | [agentaddress-dev](https://github.com/api-evangelist/agentaddress-dev) |

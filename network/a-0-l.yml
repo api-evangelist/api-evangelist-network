@@ -3473,10 +3473,6 @@ include:
   url: https://artifacts.apis.io/agent4-io/apis.yml
   x-apis-io: https://apis.io/providers/agent4-io/
   x-github: https://github.com/api-evangelist/agent4-io
-- name: agent402.dev
-  url: https://artifacts.apis.io/agent402-dev/apis.yml
-  x-apis-io: https://apis.io/providers/agent402-dev/
-  x-github: https://github.com/api-evangelist/agent402-dev
 - name: Agent402 Tools
   url: https://artifacts.apis.io/agent402-tools/apis.yml
   x-apis-io: https://apis.io/providers/agent402-tools/

@@ -466,7 +466,6 @@ Artifacts exist in the profile store or a page was built once, but the page is m
 | [csp](https://github.com/api-evangelist/csp) | csp | not built | yes |  |
 | [css](https://github.com/api-evangelist/css) | css | Moved to Topics | yes |  |
 | [csvconvert-uk](https://github.com/api-evangelist/csvconvert-uk) | csvconvert-uk | not built | yes |  |
-| [ctlogs-io](https://github.com/api-evangelist/ctlogs-io) | ctlogs-io | not built | yes |  |
 | [ctlsurf-com](https://github.com/api-evangelist/ctlsurf-com) | ctlsurf-com | not built | yes |  |
 | [ctxstore-ai](https://github.com/api-evangelist/ctxstore-ai) | ctxstore-ai | not built | yes |  |
 | [ctxt-io](https://github.com/api-evangelist/ctxt-io) | ctxt-io | not built | yes |  |
